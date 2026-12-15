@@ -1,5 +1,5 @@
 # Ferramentas de desenvolvimento (não são necessárias para usar o Offtape).
 # As versões ficam fixas para o lint e os testes darem o mesmo resultado na sua
 # máquina e na CI; o Dependabot propõe as atualizações.
-ruff==0.17.6
+ruff==0.17.7
 pytest==9.2.0
